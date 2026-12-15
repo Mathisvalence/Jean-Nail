@@ -1,19 +1,6 @@
-/* Page blanche posée par-dessus l'en-tête, le pied de page et l'éclairage (z-index 10). Pas de
-   body:has() : Next garde les pages visitées dans le DOM, il masquerait aussi les autres pages. */
 .main {
-  position: fixed;
-  inset: 0;
-  z-index: 11;
   display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: var(--space-page-y) var(--space-page-x);
-  background: var(--color-mat);
-  text-align: center;
-}
-
-.text {
-  font-family: var(--font-family-serif);
-  font-size: 1.25rem;
-  font-style: italic;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
 }
