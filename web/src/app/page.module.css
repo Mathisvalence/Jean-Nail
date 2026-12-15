@@ -1,18 +1,14 @@
-/* Page blanche : l'en-tête, le pied de page et l'éclairage sont masqués tant que l'accueil attend. */
-body:has(> .main) {
-  background: var(--color-mat);
-}
-
-body:has(> .main) > :not(.main) {
-  display: none;
-}
-
+/* Page blanche posée par-dessus l'en-tête, le pied de page et l'éclairage (z-index 10). Pas de
+   body:has() : Next garde les pages visitées dans le DOM, il masquerait aussi les autres pages. */
 .main {
+  position: fixed;
+  inset: 0;
+  z-index: 11;
   display: flex;
-  flex: 1;
   align-items: center;
   justify-content: center;
   padding: var(--space-page-y) var(--space-page-x);
+  background: var(--color-mat);
   text-align: center;
 }
 
