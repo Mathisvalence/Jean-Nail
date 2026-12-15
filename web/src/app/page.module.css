@@ -1,6 +1,23 @@
+/* Page blanche : l'en-tête, le pied de page et l'éclairage sont masqués tant que l'accueil attend. */
+body:has(> .main) {
+  background: var(--color-mat);
+}
+
+body:has(> .main) > :not(.main) {
+  display: none;
+}
+
 .main {
   display: flex;
   flex: 1;
-  flex-direction: column;
-  min-height: 0;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-page-y) var(--space-page-x);
+  text-align: center;
+}
+
+.text {
+  font-family: var(--font-family-serif);
+  font-size: 1.25rem;
+  font-style: italic;
 }
