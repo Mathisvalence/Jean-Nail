@@ -1,17 +1,17 @@
-import {HomeCollections} from '@/components/HomeCollections'
 import {PageFade} from '@/components/PageFade'
-import {getHomeCollections} from '@/sanity/collection'
 
 import styles from './page.module.css'
 
-export default async function HomePage() {
-  const collections = await getHomeCollections()
-
+/**
+ * Accueil temporaire : page blanche « En attente de réponse ».
+ * Pour rétablir le mur des collections, annuler la PR qui l'a introduite (git revert).
+ */
+export default function HomePage() {
   return (
     <PageFade>
       <main className={styles.main}>
         <h1 className="visually-hidden">Jean Nail, peintre</h1>
-        <HomeCollections collections={collections} />
+        <p className={styles.text}>En attente de réponse</p>
       </main>
     </PageFade>
   )
